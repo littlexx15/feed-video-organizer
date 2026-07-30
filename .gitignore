@@ -1,0 +1,11 @@
+.venv/
+.testdeps/
+.builddeps/
+.agents/
+build/
+dist/
+*.spec
+__pycache__/
+*.py[cod]
+.pytest_cache/
+整理日志/
