@@ -1,10 +1,40 @@
-# 信息流成片批量整理工具
+<p align="center">
+  <img src="assets/app_icon.png" alt="信息流成片批量整理工具 Logo" width="128">
+</p>
+
+<h1 align="center">信息流成片批量整理工具</h1>
+
+<p align="center">Windows 本地视频批量改名、归档、日志与撤销工具</p>
+
+<p align="center">
+  <a href="https://github.com/littlexx15/feed-video-organizer/releases/latest">下载 Windows 独立版</a>
+</p>
 
 这是一个仅在本机运行的 Windows 小工具。它会先预览，再把各产品文件夹根层级的视频改名并移动到当天日期文件夹；不会扫描更深层目录，也不会覆盖任何已有文件。
 
 ## 独立软件版
 
-已打包的单文件程序位于 `dist\信息流成片整理工具.exe`。它已包含 Python 和 PySide6，复制到其他 Windows 电脑后可直接双击运行，不需要执行 `install.bat`。应用 Logo 源文件位于 `assets\app_icon.png`，Windows 图标位于 `assets\app_icon.ico`。
+前往 [Releases](https://github.com/littlexx15/feed-video-organizer/releases/latest) 下载 `feed-video-organizer-v1.0.0.exe`。它已包含 Python 和 PySide6，可直接双击运行，不需要执行 `install.bat`。
+
+## 界面与操作流程
+
+### 1. 选择每日剪辑根目录
+
+程序会从目录名称自动识别日期，也允许手动修改文件名日期和日期文件夹。
+
+![选择根目录并识别日期](docs/screenshots/01-select-folder.png)
+
+### 2. 扫描并核对整理预览
+
+预览会列出产品名称、原文件名、新文件名、原路径、目标路径和当前状态。此时不会修改任何文件。
+
+![扫描后预览待整理视频](docs/screenshots/02-scan-preview.png)
+
+### 3. 执行整理并生成日志
+
+确认后才会真正改名和移动。完成后显示总进度，并生成 CSV 与 JSON 日志供核对或撤销。
+
+![整理完成并生成日志](docs/screenshots/03-organize-complete.png)
 
 ## 安装与启动
 
